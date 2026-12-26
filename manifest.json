@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "App Store Connect: Open in App Store",
+  "version": "1.0.0",
+  "description": "Adds an \"Open in App Store\" tab next to Distribution / Analytics / TestFlight in App Store Connect for apps that are live.",
+  "content_scripts": [
+    {
+      "matches": ["https://appstoreconnect.apple.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
